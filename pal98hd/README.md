@@ -6,6 +6,7 @@
 - 仓库根目录：引擎源码（SDLPAL + 本项目改动）。iOS 工程在 `ios/SDLPal`。
 - `pal98hd/HANDOFF.md`：完整的开发交接记录（做法、开关、坑），**先读它**。
 - `pal98hd/tools/`：美术生产与验证脚本（Python，快照；路径按原项目根目录 `~/pal98-hd` 写的）。
+- `pal98hd/DEPLOY-UBUNTU2404-WAYLAND.md`：Ubuntu 24.04 (Wayland) 编译部署完整记录；配套脚本在 `pal98hd/tools/linux/`（资源包格式转换、视频拆帧、启动）。
 - `pal98hd/sdl-metal-simulator.patch`：对 `3rd/SDL` 子模块的本地补丁（只为 iOS 模拟器 Metal，真机和其他平台不需要）。
 
 ## 不在仓库里的东西（单独交付）
